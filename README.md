@@ -1,87 +1,80 @@
-# Soky Quickstart
+# Soky.ai — AI Documents & File Tools
 
-> Minimal, copy-paste examples to call **Claude, GPT, and Gemini** through [Soky](https://soky.ai) — a unified, OpenAI-compatible AI API gateway.
->
-> One API key. One endpoint. Every major model. **20% off official pricing**, official resources, high TPM, no throttling under load.
+> **[Soky.ai](https://soky.ai)** is a web workspace where AI creates **PowerPoint, Word, Excel and PDF** documents from a prompt or a template — and a full set of converters handles everyday file formats. No install, runs in the browser, results are downloadable files.
 
 ---
 
-## Why Soky
+## What it does
 
-- **20% off official pricing** on every model (Claude 4.8 / 4.7 / 4.6, GPT 5.5 / 5.4, Gemini, and more)
-- **100% official resources** — no resold or degraded endpoints, full model quality
-- **High TPM under load** — built for production concurrency, no throttling when traffic spikes
-- **99.99% uptime** — stable, production-grade reliability
-- **OpenAI-compatible** — keep your existing SDK, change only the base URL
-- **USDT / local payments** — useful where foreign credit cards get declined
+### AI document generation
+- **Presentations** — slide decks generated from a topic brief, with previews you can flip through before download
+- **Word documents** — plans, proposals, manuals and reports with covers, tables and a table of contents; editable online
+- **Spreadsheets** — workbooks with formulas, multiple sheets and charts
+- **PDF reports** — paginated, print-ready PDFs built from your outline
+- **Templates** — a library of ready-made business templates (commercial, personnel, property, product...) you fill in instead of starting from zero
+- **Attachments & sources** — upload your own files for the AI to read and edit; a conversation assistant can also search the web for sources
 
----
+### File tools (converters)
+- **Office → PDF** — Word, PowerPoint and Excel to shareable PDF
+- **PDF → everything** — reconstruct editable Word, extract tables into Excel, rebuild slides, export pages as PNG
+- **Organize PDFs** — merge, split, compress, OCR scanned pages into searchable text, watermark, rotate/reorder/crop, protect or redact
+- **Images & HTML → PDF** — combine photos into proportional pages, print HTML with its CSS layout
+- **Excel ⇄ CSV** — open CSV data in a formatted workbook or export worksheets
 
-## The one change you need to make
+All tools run in the browser. Upload → configure → download.
 
-Soky is a drop-in replacement for the OpenAI API. Point your existing OpenAI SDK at Soky's endpoint:
-
-```
-Base URL: https://api.soky.ai/v1
-API Key:  sk-soky-...   (create one at https://soky.ai/dashboard)
-```
-
-That's it. Your existing code works unchanged.
-
----
-
-## Quickstart examples
-
-| Language / Tool | Path | Run |
-|---|---|---|
-| Python (OpenAI SDK) | [`python/`](./python) | `python chat.py` |
-| Node.js (OpenAI SDK) | [`nodejs/`](./nodejs) | `node chat.mjs` |
-| cURL | [`curl/`](./curl) | `bash chat.sh` |
-| LangChain | [`langchain/`](./langchain) | `python chat.py` |
-
-Each folder has its own README with setup steps.
+### Online editing
+Generated Word and Excel files can be edited in the browser before download; presentations render as live previews. Every change keeps the original file version.
 
 ---
 
-## Get an API key
+## How it works
 
-1. Sign up at **https://soky.ai**
-2. Open the dashboard → create an API key (starts with `sk-soky-`)
-3. Set it as an environment variable:
+1. **Sign up** at [soky.ai](https://soky.ai) — new accounts get free credits to try the tools
+2. **Describe what you need** or pick a template and upload your file
+3. **Review the preview, edit if needed, download** the finished document
 
-```bash
-export SOKY_API_KEY="sk-soky-..."
-```
+AI tasks are settled with credits after completion — you only pay for what actually ran, and failed runs refund automatically.
 
 ---
 
-## Available models (examples)
+## Pricing
 
-| Model | ID |
-|---|---|
-| Claude Sonnet 4.6 | `claude-sonnet-4-6` |
-| Claude Opus 4.8 | `claude-opus-4-8` |
-| GPT 5.5 | `gpt-5.5` |
-| GPT 5.4 | `gpt-5.4` |
-| Gemini 2.5 Pro | `gemini-2.5-pro` |
+- **Credits** — every AI task and conversion consumes credits based on real usage
+- **Monthly plans** — a monthly credit allowance plus access to the PDF organization and export tools
+- **One-time credit packs** — top up without a subscription
 
-Full list: https://soky.ai/pricing
+Details and current plans: **[soky.ai/pricing](https://soky.ai/pricing)**
+
+---
+
+## Languages
+
+The site and the workspace are fully localized: **English · 中文 · 日本語 · 한국어 · العربية** (right-to-left supported).
 
 ---
 
 ## Links
 
-- Website: https://soky.ai
-- Pricing: https://soky.ai/pricing
-- Dashboard: https://soky.ai/dashboard
-- API Docs: https://soky.ai/en/docs
+| | |
+|---|---|
+| Product | [soky.ai](https://soky.ai) |
+| File tools | [soky.ai/tools](https://soky.ai/tools) |
+| Pricing | [soky.ai/pricing](https://soky.ai/pricing) |
+| Documentation | [soky.ai/docs](https://soky.ai/docs) |
+| Privacy policy | [soky.ai/privacy](https://soky.ai/privacy) |
+| Terms of service | [soky.ai/terms](https://soky.ai/terms) |
 
 ---
 
-## License
+## 中文简介
 
-MIT — see [LICENSE](./LICENSE). Use it, fork it, ship it.
+**[Soky.ai](https://soky.ai)** 是一个网页工作台：AI 直接根据一句话需求或模板生成 **PPT、Word、Excel、PDF** 文档，并内置全套常用格式转换工具。
 
----
+- **AI 文档生成**：演示文稿、Word 方案/手册/报告、带公式图表的 Excel、排版完整的 PDF 报告；商务模板库直接套用
+- **文件工具**：Office 转 PDF、PDF 转 Word/Excel/PPT/PNG、合并/拆分/压缩/OCR/水印/加密 PDF、图片和 HTML 转 PDF、CSV ⇄ Excel
+- **在线编辑**：Word、Excel 可在浏览器里直接改，PPT 实时预览，改完再下载
+- **计费**：按实际用量扣积分，失败自动退回；新账号送免费体验额度，月度套餐解锁 PDF 整理与导出工具
+- **多语言**：中/英/日/韩/阿拉伯语（RTL）
 
-*Not affiliated with Anthropic, OpenAI, or Google. Soky is an independent API gateway; all model names belong to their respective owners.*
+打开 **[soky.ai](https://soky.ai)** 即可使用，无需安装。
